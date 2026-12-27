@@ -1,1 +1,1 @@
-[]
+[{"values":["AQA Retrofit Demo (Gradle + TestNG + Retrofit)"],"name":"Project"},{"values":["21 (Eclipse Temurin LTS)"],"name":"Java.Version"},{"values":["Gradle 9.0.0 (Groovy DSL)"],"name":"Build.Tool"},{"values":["TestNG 7.10.2"],"name":"Test.Framework"},{"values":["Retrofit 2.11.0 + OkHttp"],"name":"HTTP.Client"},{"values":["Jackson 2.18.2"],"name":"Serialization"},{"values":["GitHub Actions (Ubuntu Latest)"],"name":"CI.CD"}]
