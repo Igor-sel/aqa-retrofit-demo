@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.aqa.retrofit.tests.PostsRetrofitTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-27T06:25:46.974Z" hostname="DESKTOP-ANGELIN" time="1.398">
+  <properties/>
+  <testcase name="shouldCreatePost" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.479"/>
+  <testcase name="shouldDeletePost" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.375"/>
+  <testcase name="shouldFilterPostsByUser[0](1)" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.043"/>
+  <testcase name="shouldFilterPostsByUser[1](2)" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.035"/>
+  <testcase name="shouldFilterPostsByUser[2](3)" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.028"/>
+  <testcase name="shouldGetAllPosts" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.027"/>
+  <testcase name="shouldGetPostById" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.025"/>
+  <testcase name="shouldUpdatePost" classname="org.aqa.retrofit.tests.PostsRetrofitTest" time="0.375"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> POST https://jsonplaceholder.typicode.com/posts (86-byte body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: <-- 201 https://jsonplaceholder.typicode.com/posts (360ms, 102-byte body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> DELETE https://jsonplaceholder.typicode.com/posts/1
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: <-- 200 https://jsonplaceholder.typicode.com/posts/1 (370ms, 2-byte body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> GET https://jsonplaceholder.typicode.com/posts?userId=1
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: <-- 200 https://jsonplaceholder.typicode.com/posts?userId=1 (24ms, unknown-length body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> GET https://jsonplaceholder.typicode.com/posts?userId=2
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: <-- 200 https://jsonplaceholder.typicode.com/posts?userId=2 (31ms, unknown-length body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> GET https://jsonplaceholder.typicode.com/posts?userId=3
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: <-- 200 https://jsonplaceholder.typicode.com/posts?userId=3 (25ms, unknown-length body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> GET https://jsonplaceholder.typicode.com/posts
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: <-- 200 https://jsonplaceholder.typicode.com/posts (21ms, unknown-length body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> GET https://jsonplaceholder.typicode.com/posts/1
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: <-- 200 https://jsonplaceholder.typicode.com/posts/1 (22ms, unknown-length body)
+Dec 27, 2026 9:25:47 AM okhttp3.internal.platform.Platform log
+INFO: --> PUT https://jsonplaceholder.typicode.com/posts/1 (68-byte body)
+Dec 27, 2026 9:25:48 AM okhttp3.internal.platform.Platform log
+INFO: <-- 200 https://jsonplaceholder.typicode.com/posts/1 (372ms, unknown-length body)
+]]></system-err>
+</testsuite>

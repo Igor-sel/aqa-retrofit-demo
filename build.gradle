@@ -1,0 +1,34 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.aqa'
+version = '1.0-SNAPSHOT'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.testng:testng:7.10.2'
+    testImplementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    testImplementation 'com.squareup.retrofit2:converter-jackson:2.11.0'
+    testImplementation 'com.fasterxml.jackson.core:jackson-databind:2.18.2'
+    testImplementation 'org.assertj:assertj-core:3.27.3'
+    testImplementation 'org.slf4j:slf4j-simple:2.0.16'
+    testImplementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
+}
+
+test {
+    useTestNG()
+    testLogging {
+        events "passed", "skipped", "failed"
+        exceptionFormat "full"
+        showStandardStreams = true
+    }
+}
