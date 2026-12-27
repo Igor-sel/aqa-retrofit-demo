@@ -33,6 +33,7 @@ jobs:
       - name: Install Allure CLI and generate HTML Report
         if: always()
         run: |
+          cp src/test/resources/environment.properties build/allure-results/
           npm install -g allure-commandline
           allure generate build/allure-results -o allure-report --clean
 
@@ -51,4 +52,3 @@ jobs:
           name: allure-results
           path: build/allure-results
           retention-days: 7
-          
